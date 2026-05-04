@@ -14,4 +14,12 @@ class TaskController extends Controller
 
     return redirect()->back();
 }
+public function destroy($id)
+{
+    $task = \App\Models\Task::find($id);
+    if($task){
+        $task->delete();
+    }
+    return redirect()->back();
+}
 }

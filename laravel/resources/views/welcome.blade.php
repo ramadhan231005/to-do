@@ -21,7 +21,7 @@
             <li>
                 {{ $task->task_name }}
                 <!-- Form Hapus -->
-                <form action="/tasks/{{ $task->id }}" method="POST" style="display:inline;">
+                <form action="{{ route('tasks.destroy', $task->id) }}" method="POST" style="display:inline;">
                     @csrf
                     @method('DELETE')
                     <button type="submit">Hapus</button>

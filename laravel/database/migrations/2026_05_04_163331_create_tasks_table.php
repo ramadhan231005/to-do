@@ -18,7 +18,7 @@ return new class extends Migration
             Schema::table('tasks', function (Blueprint $table) {
                 $table->string('status')->default('pending');
             });
-        }
+        }   
     }
 
     public function down(): void
